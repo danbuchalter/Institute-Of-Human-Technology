@@ -8,9 +8,10 @@
 
 Before touching any code or making any decisions:
 
-1. Read the **top entry** of `SESSION-LOG.md` — this tells you exactly what was built last session, what was tested, and what the next priority is
-2. Skim the **CRITICAL and HIGH PRIORITY** sections of `SPECS-AND-BUGS.md` — know what's broken
-3. Then and only then, confirm to Jeffrey that you are up to date and ready
+1. Read **`AIP-CANON.md`** — the single source-of-truth hierarchy. If any other document conflicts with it, the Canon wins (except the live code, which is always the ultimate arbiter).
+2. Read the **top entry** of `SESSION-LOG.md` — this tells you exactly what was built last session, what was tested, and what the next priority is
+3. Skim the **CRITICAL and HIGH PRIORITY** sections of `SPECS-AND-BUGS.md` — know what's broken
+4. Then and only then, confirm to Jeffrey that you are up to date and ready
 
 **Opening response format:**
 > "Up to date. Last session: [1 sentence summary]. Next priority: [what SESSION-LOG says]. Ready."
